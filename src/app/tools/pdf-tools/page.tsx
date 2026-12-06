@@ -1213,7 +1213,7 @@ export default function NextGenPdfWorkspacePage() {
 
   return (
     <div
-      className="fixed inset-0 z-[90] w-screen h-screen overflow-hidden flex flex-col select-none text-[#0F172A] bg-[#F3F5F8]"
+      className="fixed inset-0 z-[90] w-full h-[100dvh] overflow-hidden flex flex-col select-none text-[#0F172A] bg-[#F3F5F8]"
       style={{ fontFamily: 'Inter, -apple-system, BlinkMacSystemFont, sans-serif' }}
     >
       <input ref={fileInputRef} type="file" accept=".pdf,application/pdf" className="hidden" onChange={(e) => handleImportPdf(e, false)} />
@@ -1932,7 +1932,7 @@ export default function NextGenPdfWorkspacePage() {
 
       {/* BODY: Zone C + Zone D */}
       <div className="flex-1 min-h-0 flex relative overflow-hidden">
-        <aside className={`shrink-0 bg-white border-r border-[#E5E7EB] flex flex-col transition-all duration-200 z-10 ${railCollapsed ? 'w-[44px]' : 'w-[240px]'}`}>
+        <aside className={`hidden md:flex shrink-0 bg-white border-r border-[#E5E7EB] flex flex-col transition-all duration-200 z-10 ${railCollapsed ? 'w-[44px]' : 'w-[240px]'}`}>
           {railCollapsed ? (
             <div className="flex flex-col items-center py-3 gap-3">
               <button type="button" onClick={() => setRailCollapsed(false)} title="Expand Navigation Rail" className="p-1.5 rounded-lg hover:bg-[#F1F5F9] text-[#475569] cursor-pointer">
